@@ -1,0 +1,42 @@
+:root {
+  --bg: #f4f7fb;
+  --primary: #0a1f44;
+  --accent: #1abcfe;
+}
+
+*{box-sizing:border-box}
+body { margin:0; font-family: Arial, Helvetica, sans-serif; background:var(--bg); color:#222; }
+
+.container { max-width:1100px; margin:0 auto; padding:0 20px; }
+
+.site-header { background:var(--primary); color:#fff; padding:14px 0; position:sticky; top:0; z-index:100; }
+.site-header .container { display:flex; align-items:center; justify-content:space-between; }
+.brand { font-weight:700; display:flex; gap:8px; align-items:center; }
+.logo-dot { width:10px; height:10px; background:var(--accent); border-radius:50%; display:inline-block; }
+.top-nav a { color:#fff; text-decoration:none; margin-left:18px; font-weight:600; }
+.top-nav a:hover { opacity:.9; }
+
+.hero { padding:80px 0; background:linear-gradient(135deg,#173661,#0b2553); color:white; text-align:center; }
+.hero h1 { font-size:2.25rem; margin-bottom:8px; }
+.hero p { margin-bottom:0; opacity:0.9; }
+
+.section { padding:50px 0; text-align:center; }
+.section-alt { background:#eef3fb; }
+
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:12px; margin-top:20px; }
+.card { background:white; padding:18px; border-radius:10px; box-shadow:0 8px 20px rgba(15,23,42,0.06); }
+
+.contact-form { max-width:900px; margin:18px auto 0; text-align:left; }
+.form-row { display:grid; grid-template-columns: 1fr 1fr; gap:16px; margin-bottom:12px; }
+label { font-weight:700; display:block; margin-bottom:6px; }
+input, textarea { width:100%; padding:12px 14px; border-radius:8px; border:1px solid #d6e1ef; background:#fff; }
+input:focus, textarea:focus { outline:none; box-shadow:0 0 0 4px rgba(26,188,254,0.12); border-color:var(--accent); }
+
+.btn { padding:10px 16px; border-radius:8px; border:none; cursor:pointer; font-weight:700; }
+.btn-primary { background:var(--primary); color:#fff; }
+.form-status { margin-top:10px; font-weight:700; color: #0b4a6f; }
+
+@media (max-width:900px){
+  .form-row { grid-template-columns: 1fr; }
+  .top-nav a { margin-left: 10px; }
+}
